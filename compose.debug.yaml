@@ -1,0 +1,6 @@
+services:
+  projetoavio:
+    image: projetoavio
+    build:
+      context: .
+      dockerfile: ./Dockerfile
